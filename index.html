@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center my-4">Memory Game</h1>
+        <div class="text-center my-2">
+            <label for="numberOfCards">Number of Cards(between 2 and 40 and must be even)</label>
+            <input type="number" id="numberOfCards" name="numberOfCards" min="2" max="40">
+            <input type="submit" id="submit">
+        </div>   
+        <div class="text-center my-2">
+            <button id="multiplayer">Multiplayer</button>
+        </div>     
+        <div id="game-board" class="row justify-content-center"></div>
+        <div class="cssButton"><button class="resetButton" id="resetButton">Reset</button></div>
+        <h2 id="endGame" class="endGame">You won! 🎉</h2>
+        <h2 id="endGameP1" class="endGame">Player1 won! 🎉</h2>
+        <h2 id="endGameP2" class="endGame">Player2 won! 🎉</h2>
+        <h2 id="endGameP3" class="endGame">Both won! 🎉</h2>
+        
+        <div class="my-2 player" id="player">
+            <h2 id="player1">Player 1: </h2>
+            <h4 class="my-2" id="currentPlayer"></h4>
+            <h2 id="player2">Player 2:</h2>
+        </div>
+
+    </div>
+    <script type="module" src="dist/script.js"></script>
+</body>
+</html>

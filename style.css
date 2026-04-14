@@ -1,0 +1,79 @@
+body {
+    background-color: #f8f9fa;
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    gap: 10px;
+}
+
+.card {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 8px;
+    user-select: none;
+}
+
+.card-player1{
+    background-color: red;
+}
+.card-player2{
+    background-color: blue;
+}
+
+.card.flipped {
+    background-color: #28a745;
+}
+.cssButton
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.resetButton{
+    width: 150px;
+    height: 30px;
+}
+
+.endGame 
+{
+    display: none;
+
+}
+
+.end {
+    display: block;
+    margin-top: 50px;
+    justify-content: center;
+    display: flex;
+}
+
+#player1
+{
+    color: red;
+}
+
+#player2
+{
+    color: blue;
+}
+
+.player{
+    display: none;
+}
+
+.multi{
+    justify-content: space-between;
+    display: flex;
+    gap: 60px;
+}
